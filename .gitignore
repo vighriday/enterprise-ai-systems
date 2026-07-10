@@ -1,0 +1,6 @@
+# local tooling / noise — not part of the GitBook source
+.veris/
+.DS_Store
+Thumbs.db
+node_modules/
+*.log
